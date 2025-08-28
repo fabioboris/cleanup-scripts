@@ -24,8 +24,8 @@ Removes old files from common log directories (`log`, `logs`, `tmp` and `temp`) 
 1. **Clone or download** the scripts to your local machine:
 
    ```bash
-   curl -O https://raw.githubusercontent.com/your-repo/cleanup-git.sh
-   curl -O https://raw.githubusercontent.com/your-repo/cleanup-logs.sh
+   curl -O https://raw.githubusercontent.com/fabioboris/cleanup-scripts/refs/heads/main/cleanup-git.sh
+   curl -O https://raw.githubusercontent.com/fabioboris/cleanup-scripts/refs/heads/main/cleanup-logs.sh
    ```
 
 2. **Make them executable**:
